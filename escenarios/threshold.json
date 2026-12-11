@@ -1,0 +1,5 @@
+{
+  "fetchMode": "THRESHOLD",
+  "operationMode": "ACCEPTED",
+  "operatorSource": "PUBLIC"
+}

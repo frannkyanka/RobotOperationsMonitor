@@ -1,0 +1,31 @@
+{
+  "fetchMode": "CUSTOM",
+  "operationMode": "ACCEPTED",
+  "operatorSource": "PUBLIC",
+  "robots": [
+    {
+      "id": "R01",
+      "name": "Atlas",
+      "sector": "Recepcion",
+      "battery": 65,
+      "status": "IDLE",
+      "ageSeconds": 2
+    },
+    {
+      "id": "R02",
+      "name": "Nexo",
+      "sector": "Pasillo",
+      "battery": 15,
+      "status": "IDLE",
+      "ageSeconds": 2
+    },
+    {
+      "id": "R03",
+      "name": "Orion",
+      "sector": "Deposito",
+      "battery": 80,
+      "status": "ERROR",
+      "ageSeconds": 2
+    }
+  ]
+}
